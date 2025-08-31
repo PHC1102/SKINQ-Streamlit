@@ -1,0 +1,7 @@
+streamlit
+torch
+transformers
+Pillow
+accelerate
+safetensors
+torchvision
